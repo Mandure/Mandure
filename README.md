@@ -40,7 +40,7 @@ I believe good software should work well, solve real problems, and be easy to us
 
 <!-- ================= TECH STACK ================= -->
 
-## 🛠️ Tech Stack
+
 
 <!-- PROGRAMMING LANGUAGES -->
 <p align="center">
@@ -114,14 +114,14 @@ I believe good software should work well, solve real problems, and be easy to us
 
 <!-- MANDURE // CONTRIBUTION STREAK -->
 
+
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com/?user=Mandure&theme=transparent&hide_border=true&background=0D1117&ring=00FF88&fire=00FF88&currStreakLabel=00FF88&sideLabels=00FF88&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=82958A"
+    src="https://streak-stats.demolab.com/?user=Mandure&theme=transparent&hide_border=true&background=0D1117&ring=FF6B00&fire=FF4500&currStreakLabel=FF8C00&currStreakNum=FFFFFF&sideLabels=00FF88&sideNums=C9D1D9&dates=82958A"
     width="75%"
-    alt="MANDURE personal GitHub contribution streak"
+    alt="MANDURE GitHub contribution streak with orange fire flame"
   />
 </p>
-
 
 ---
 
