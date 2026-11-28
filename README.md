@@ -1,129 +1,242 @@
 <!--
-  MANDURE | TECH TERMINAL PROFILE
-  GitHub Profile README
+  MANDURE // GITHUB PROFILE
+  CYBER ENGINEERING INTERFACE
 -->
 
-<div align="center">
+<!-- ================= HEADER ================= -->
 
-<pre>
-┌──────────────────────────────────────────────────────┐
-│                                                      │
-│   M A N D U R E                                      │
-│                                                      │
-│   SOFTWARE DEVELOPMENT                               │
-│   WEB  /  MOBILE  /  SYSTEMS                         │
-│                                                      │
-│   Building useful things with code.                  │
-│                                                      │
-└──────────────────────────────────────────────────────┘
-</pre>
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,50:0B2239,100:06B6D4&height=230&section=header&text=MANDURE&fontSize=68&fontColor=E6FBFF&fontAlignY=38&desc=WEB%20%2F%20MOBILE%20%2F%20SYSTEMS%20DEVELOPER&descSize=16&descAlignY=60&animation=twinkling"
+    width="100%"
+    alt="MANDURE developer profile"
+  />
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=true&width=500&height=40&lines=%24+building+for+the+web;%24+developing+mobile+applications;%24+exploring+systems+programming;%24+turning+ideas+into+software" alt="Developer terminal animation" />
+<!-- ================= TYPING ANIMATION ================= -->
 
-</div>
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=850&color=22D3EE&center=true&vCenter=true&repeat=true&width=600&height=50&lines=%3E+initializing+developer+environment...;%3E+building+web+experiences;%3E+developing+mobile+applications;%3E+exploring+systems+programming;%3E+turning+ideas+into+software"
+    alt="Animated developer terminal"
+  />
+</p>
 
 ---
 
-### `01 / ABOUT`
+<!-- ================= LIVE WEBSITE ================= -->
 
-I'm a developer interested in how software is designed, built, and brought to life.
+## `01 // LIVE PORTFOLIO`
 
-I work across web development, mobile application development, and systems programming. I enjoy exploring new technologies, solving practical problems, and building software that people can actually use.
-
-My focus is on functionality, clean code, and thoughtful implementation rather than unnecessary complexity.
-
-### `02 / TECHNOLOGY`
-
-**Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=js,html,css,dart,cpp,java&theme=dark" alt="JavaScript, HTML, CSS, Dart, C++, Java" />
+<p align="center">
+  <a href="https://mandure.com">
+    <img
+      src="https://image.thum.io/get/width/1200/crop/680/noanimate/https://mandure.com"
+      width="100%"
+      alt="MANDURE live portfolio website preview"
+    />
+  </a>
 </p>
 
-**Frameworks**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,flutter&theme=dark" alt="React and Flutter" />
+<p align="center">
+  <a href="https://mandure.com">
+    <img
+      src="https://img.shields.io/badge/OPEN_LIVE_PORTFOLIO-00DDF5?style=for-the-badge&logo=googlechrome&logoColor=06121C"
+      alt="Open live portfolio"
+    />
+  </a>
 </p>
 
-**Development areas**
+<p align="center">
+  <sub>Explore my website, projects, and interactive 3D developer Lanyard.</sub>
+</p>
 
-| Area | Focus |
-|---|---|
-| Web | Responsive websites and web applications |
-| Mobile | Cross-platform application development |
-| Systems | Programming fundamentals and software development |
+---
 
-### `03 / GITHUB ANALYTICS`
+<!-- ================= ABOUT ================= -->
 
-<div align="center">
+## `02 // ABOUT`
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Mandure&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9" alt="GitHub statistics" />
+I'm a developer driven by curiosity, creativity, and a genuine interest in technology.
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mandure&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Most used programming languages" />
+I enjoy building software across web development, mobile applications, and systems programming. My focus is on practical solutions, clean code, reliable functionality, and thoughtful design.
 
-</div>
+I believe good software should work well, solve real problems, and be easy to use.
 
-### `04 / CONTRIBUTION MAP`
+---
+
+<!-- ================= TECH STACK ================= -->
+
+## `03 // TECHNOLOGY STACK`
+
+**PROGRAMMING LANGUAGES**
+
+<p align="left">
+  <img
+    src="https://skillicons.dev/icons?i=js,html,css,dart,cpp,java&theme=dark"
+    alt="JavaScript, HTML, CSS, Dart, C++, Java"
+  />
+</p>
+
+**FRAMEWORKS**
+
+<p align="left">
+  <img
+    src="https://skillicons.dev/icons?i=react,flutter&theme=dark"
+    alt="React and Flutter"
+  />
+</p>
+
+**DEVELOPMENT TOOLS**
+
+<p align="left">
+  <img
+    src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"
+    alt="Git, GitHub and VS Code"
+  />
+</p>
+
+---
+
+<!-- ================= DEVELOPMENT DOMAINS ================= -->
+
+## `04 // DEVELOPMENT DOMAINS`
+
+| DOMAIN | DEVELOPMENT FOCUS |
+|:---|:---|
+| WEB | Responsive websites and web applications |
+| MOBILE | Cross-platform mobile applications |
+| SYSTEMS | Programming fundamentals and software development |
+
+---
+
+<!-- ================= GITHUB STATS ================= -->
+
+## `05 // GITHUB ANALYTICS`
+
+<p align="center">
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api?username=Mandure&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9"
+    alt="MANDURE GitHub statistics"
+  />
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mandure&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9"
+    alt="Most used programming languages"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=Mandure&theme=transparent&hide_border=true&ring=22D3EE&fire=06B6D4&currStreakLabel=22D3EE"
+    width="65%"
+    alt="GitHub contribution streak"
+  />
+</p>
+
+---
+
+<!-- ================= CONTRIBUTION SNAKE ================= -->
+
+## `06 // CONTRIBUTION NETWORK`
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/Mandure/Mandure/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/Mandure/Mandure/output/github-contribution-grid-snake.svg">
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Mandure/Mandure/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Mandure/Mandure/output/github-contribution-grid-snake.svg"
+    />
     <img
       src="https://raw.githubusercontent.com/Mandure/Mandure/output/github-contribution-grid-snake.svg"
       width="100%"
-      alt="Contribution Snake">
+      alt="MANDURE animated GitHub contribution snake"
+    />
   </picture>
 </p>
 
-<div align="center">
+<!-- ================= ACTIVITY GRAPH ================= -->
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mandure&bg_color=0D1117&color=38BDF8&line=0EA5E9&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity" />
-
-</div>
-
-### `05 / PROJECTS`
-
-Explore what I'm working on:
-
-<div align="center">
-
-<a href="https://github.com/Mandure?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE%20REPOSITORIES-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Explore repositories" />
-</a>
-
-<a href="https://mandure.com">
-  <img src="https://img.shields.io/badge/PERSONAL%20WEBSITE-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Personal website" />
-</a>
-
-</div>
-
-### `06 / CONNECT`
-
-<div align="center">
-
-<a href="https://github.com/Mandure">
-  <img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://t.me/mandureDev">
-  <img src="https://img.shields.io/badge/Telegram-0D1117?style=flat-square&logo=telegram&logoColor=38BDF8" alt="Telegram" />
-</a>
-<a href="https://instagram.com/mandure.dev">
-  <img src="https://img.shields.io/badge/Instagram-0D1117?style=flat-square&logo=instagram&logoColor=E4405F" alt="Instagram" />
-</a>
-<a href="https://mandure.com">
-  <img src="https://img.shields.io/badge/Website-0D1117?style=flat-square&logo=googlechrome&logoColor=38BDF8" alt="Website" />
-</a>
-
-</div>
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Mandure&bg_color=0D1117&color=22D3EE&line=0891B2&point=FFFFFF&area=true&hide_border=true"
+    width="100%"
+    alt="GitHub contribution activity graph"
+  />
+</p>
 
 ---
 
-<div align="center">
-  <samp>MANDURE / END OF FILE</samp>
-</div>
+<!-- ================= PROJECTS ================= -->
 
-<!-- END OF README -->
+## `07 // PROJECT DIRECTORY`
+
+<p align="center">
+  <a href="https://github.com/Mandure?tab=repositories">
+    <img
+      src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE"
+      alt="Explore GitHub repositories"
+    />
+  </a>
+  <a href="https://mandure.com">
+    <img
+      src="https://img.shields.io/badge/LIVE_PORTFOLIO-0D1117?style=for-the-badge&logo=googlechrome&logoColor=22D3EE"
+      alt="Visit portfolio"
+    />
+  </a>
+</p>
+
+---
+
+<!-- ================= SOCIAL LINKS ================= -->
+
+## `08 // CONNECT`
+
+<p align="center">
+  <a href="https://github.com/Mandure">
+    <img
+      src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF"
+      alt="GitHub"
+    />
+  </a>
+  <a href="https://t.me/mandureDev">
+    <img
+      src="https://img.shields.io/badge/TELEGRAM-0D1117?style=for-the-badge&logo=telegram&logoColor=22D3EE"
+      alt="Telegram"
+    />
+  </a>
+  <a href="https://instagram.com/mandure.dev">
+    <img
+      src="https://img.shields.io/badge/INSTAGRAM-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F"
+      alt="Instagram"
+    />
+  </a>
+  <a href="https://mandure.com">
+    <img
+      src="https://img.shields.io/badge/WEBSITE-0D1117?style=for-the-badge&logo=googlechrome&logoColor=22D3EE"
+      alt="Website"
+    />
+  </a>
+</p>
+
+---
+
+<!-- ================= FOOTER ================= -->
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,50:0B2239,100:06B6D4&height=120&section=footer&animation=twinkling"
+    width="100%"
+    alt="MANDURE animated footer"
+  />
+</p>
+
+<p align="center">
+  <samp>MANDURE // BUILDING WITH PURPOSE.</samp>
+</p>
+
+<!-- END OF MANDURE PROFILE -->
