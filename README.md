@@ -38,36 +38,43 @@ I believe good software should work well, solve real problems, and be easy to us
 ## `02 // TECH STACK`
 
 
+<!-- ================= TECH STACK ================= -->
 
+## 🛠️ Tech Stack
+
+<!-- PROGRAMMING LANGUAGES -->
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img
-      src="https://skillicons.dev/icons?i=js,html,css,dart,cpp,java&theme=dark"
-      alt="JavaScript, HTML, CSS, Dart, C++, Java"
-    />
-  </a>
+  <img
+    src="https://skillicons.dev/icons?i=cpp,java,js,dart&theme=dark&perline=6"
+    alt="C++, Java, JavaScript, Dart"
+  />
 </p>
 
-
+<!-- WEB & MOBILE DEVELOPMENT -->
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img
-      src="https://skillicons.dev/icons?i=react,flutter,nodejs&theme=dark"
-      alt="React, Flutter, Node.js"
-    />
-  </a>
+  <img
+    src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,tailwind,flutter&theme=dark&perline=7"
+    alt="HTML, CSS, React, Next.js, Node.js, Tailwind CSS, Flutter"
+  />
 </p>
 
-
+<!-- DEVELOPMENT TOOLS & DATABASES -->
+<p align="center">
+  <img
+    src="https://skillicons.dev/icons?i=androidstudio,firebase,git,github,mysql,mongodb,vscode&theme=dark&perline=7"
+    alt="Android Studio, Firebase, Git, GitHub, MySQL, MongoDB, VS Code"
+  />
+</p>
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img
-      src="https://skillicons.dev/icons?i=androidstudio,git,github,vscode,mysql,mongodb&theme=dark"
-      alt="Android Studio, Git, GitHub, VS Code, MySQL, MongoDB"
-    />
-  </a>
+  <img
+    src="https://img.shields.io/badge/Bruno-API%20Testing-2ECC71?style=for-the-badge&logo=bruno&logoColor=white&labelColor=20242D"
+    alt="Bruno API Client"
+  />
 </p>
+
+<!-- ================= END TECH STACK ================= -->
+
 
 <p align="center">
   <img
