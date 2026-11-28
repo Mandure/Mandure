@@ -37,7 +37,7 @@ I believe good software should work well, solve real problems, and be easy to us
 
 ## `02 // TECH STACK`
 
-**LANGUAGES**
+
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -48,7 +48,6 @@ I believe good software should work well, solve real problems, and be easy to us
   </a>
 </p>
 
-**FRAMEWORKS & RUNTIME**
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -59,7 +58,7 @@ I believe good software should work well, solve real problems, and be easy to us
   </a>
 </p>
 
-**TOOLS, PLATFORMS & DATABASES**
+
 
 <p align="center">
   <a href="https://skillicons.dev">
