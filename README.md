@@ -142,15 +142,18 @@ I believe good software should work well, solve real problems, and be easy to us
   </picture>
 </p>
 
+
+
 <!-- GITHUB ACTIVITY GRAPH -->
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Mandure&bg_color=030806&color=00FF88&line=00C96B&point=FFFFFF&area=true&hide_border=true"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mandure&bg_color=030806&color=00FF88&line=00C96B&point=FFFFFF&area=true&hide_border=true"
     width="100%"
-    alt="GitHub contribution activity graph"
+    alt="MANDURE GitHub contribution activity graph"
   />
 </p>
+
 
 ---
 
