@@ -95,26 +95,27 @@ I believe good software should work well, solve real problems, and be easy to us
 
 ---
 
+
 ## `04 // GITHUB ANALYTICS`
 
 <p align="center">
   <img
     height="165"
-    src="https://github-readme-stats.vercel.app/api?username=Mandure&show_icons=true&hide_border=true&bg_color=030806&title_color=00FF88&icon_color=00FF88&text_color=C9D1D9"
+    src="https://github-readme-stats.vercel.app/api?username=Mandure&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF88&icon_color=00FF88&text_color=C9D1D9"
     alt="MANDURE GitHub statistics"
   />
   <img
     height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mandure&layout=compact&hide_border=true&bg_color=030806&title_color=00FF88&text_color=C9D1D9"
-    alt="Most used programming languages"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mandure&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF88&text_color=C9D1D9"
+    alt="MANDURE most used languages"
   />
 </p>
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com/?user=Mandure&theme=transparent&hide_border=true&background=030806&ring=00FF88&fire=00FF88&currStreakLabel=00FF88&sideLabels=C9D1D9&dates=82958A"
+    src="https://streak-stats.demolab.com/?user=Mandure&theme=transparent&hide_border=true&background=0D1117&ring=00FF88&fire=00FF88&currStreakLabel=00FF88&sideLabels=C9D1D9&dates=82958A"
     width="65%"
-    alt="GitHub contribution streak"
+    alt="MANDURE GitHub contribution streak"
   />
 </p>
 
