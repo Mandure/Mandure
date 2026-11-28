@@ -111,13 +111,17 @@ I believe good software should work well, solve real problems, and be easy to us
   />
 </p>
 
+
+<!-- MANDURE // CONTRIBUTION STREAK -->
+
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com/?user=Mandure&theme=transparent&hide_border=true&background=0D1117&ring=00FF88&fire=00FF88&currStreakLabel=00FF88&sideLabels=C9D1D9&dates=82958A"
-    width="65%"
-    alt="MANDURE GitHub contribution streak"
+    src="https://streak-stats.demolab.com/?user=Mandure&theme=transparent&hide_border=true&background=0D1117&ring=00FF88&fire=00FF88&currStreakLabel=00FF88&sideLabels=00FF88&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=82958A"
+    width="75%"
+    alt="MANDURE personal GitHub contribution streak"
   />
 </p>
+
 
 ---
 
