@@ -66,6 +66,19 @@ My focus is on functionality, clean code, and thoughtful implementation rather t
 
 ### `04 / CONTRIBUTION MAP`
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Mandure/Mandure/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Mandure/Mandure/output/github-contribution-grid-snake.svg">
+    <img
+      src="https://raw.githubusercontent.com/Mandure/Mandure/output/github-contribution-grid-snake.svg"
+      width="100%"
+      alt="Contribution Snake">
+  </picture>
+</p>
+
 <div align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mandure&bg_color=0D1117&color=38BDF8&line=0EA5E9&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity" />
