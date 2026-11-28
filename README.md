@@ -142,8 +142,6 @@ I believe good software should work well, solve real problems, and be easy to us
   </picture>
 </p>
 
-
-
 <!-- GITHUB ACTIVITY GRAPH -->
 
 <p align="center">
